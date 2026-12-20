@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AutoPredict PK gauge">
+  <rect width="64" height="64" rx="14" fill="#0b0d10"/>
+  <path d="M12 46a24 24 0 1 1 40 0" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M17 30h-5m10-9-4-4m14 1v-6m16 18h5" stroke="#f8fafc" stroke-width="3"/>
+  <path d="m28 35 20-17-12 22Z" fill="#ef4444"/>
+  <circle cx="32" cy="38" r="5" fill="#f8fafc"/>
+</svg>
