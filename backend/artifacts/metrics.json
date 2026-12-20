@@ -1,0 +1,65 @@
+{
+  "best_model": "RandomForest",
+  "mae": 230663.42887354788,
+  "rmse": 741655.71705389,
+  "r2": 0.9647228500825701,
+  "rows_used": 70390,
+  "models": [
+    {
+      "name": "Ridge",
+      "mae": 287751.82736159884,
+      "rmse": 1084256.6263911899,
+      "r2": 0.9246031914639632
+    },
+    {
+      "name": "RandomForest",
+      "mae": 230663.42887354788,
+      "rmse": 741655.71705389,
+      "r2": 0.9647228500825701
+    },
+    {
+      "name": "XGBoost",
+      "mae": 233783.24158261117,
+      "rmse": 736374.1221834143,
+      "r2": 0.9652235033791573
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "CC",
+      "importance": 1189509.5237398914
+    },
+    {
+      "feature": "car_age",
+      "importance": 873932.3446391486
+    },
+    {
+      "feature": "Transmission",
+      "importance": 371946.34534218814
+    },
+    {
+      "feature": "Model",
+      "importance": 314119.2997229758
+    },
+    {
+      "feature": "Make",
+      "importance": 129298.51631714353
+    },
+    {
+      "feature": "Mileage",
+      "importance": 51804.123891786825
+    },
+    {
+      "feature": "Version",
+      "importance": 46594.87701977886
+    },
+    {
+      "feature": "Registered City",
+      "importance": 34445.88235261559
+    },
+    {
+      "feature": "Assembly",
+      "importance": 21452.701511840307
+    }
+  ]
+}
