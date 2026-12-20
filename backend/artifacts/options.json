@@ -1,0 +1,1964 @@
+{
+  "makes": {
+    "Audi": {
+      "A3": [
+        "1.2 TFSI",
+        "1.2 TFSI Design Line",
+        "1.2 TFSI Exclusive Line",
+        "1.2 TFSI Standard",
+        "1.4 TFSI",
+        "1.8 TFSI",
+        "1.8 TFSI Quattro"
+      ],
+      "A4": [
+        "1.4 TFSI",
+        "1.8 TFSI",
+        "2.0 TFSI",
+        "S-Line Competition"
+      ],
+      "A5": [
+        "1.4 TFSI Sportback",
+        "1.8 TFSI",
+        "2.0 TFSI Quattro",
+        "S-Line Competition"
+      ],
+      "A6": [
+        "1.8 TFSI",
+        "1.8 TFSI Business Class Edition",
+        "2.0 TFSI",
+        "2.8 FSI Quattro"
+      ],
+      "Q7": [
+        "3.0 TDI",
+        "3.0 TFSI",
+        "3.0 TFSI S-Line",
+        "3.6 FSI"
+      ],
+      "e-tron": [
+        "50 Quattro 230 kW"
+      ]
+    },
+    "BMW": {
+      "3": [
+        "Series",
+        "Series 316i",
+        "Series 318i",
+        "Series 320d",
+        "Series 320i",
+        "Series 325i",
+        "Series 335i"
+      ],
+      "5": [
+        "Series",
+        "Series 520d",
+        "Series 520i",
+        "Series 523i",
+        "Series 525i",
+        "Series 528i",
+        "Series 530d",
+        "Series 530e",
+        "Series 530i",
+        "Series ActiveHybrid 5"
+      ],
+      "7": [
+        "Series",
+        "Series 730Li",
+        "Series 730d",
+        "Series 730i",
+        "Series 735i",
+        "Series 740 Le xDrive",
+        "Series 740i",
+        "Series 745Li",
+        "Series 745i",
+        "Series 750i",
+        "Series 760Li",
+        "Series ActiveHybrid 7"
+      ],
+      "X1": [
+        "sDrive18i"
+      ],
+      "X5": [
+        "Series",
+        "Series 3.0i",
+        "Series xDrive30d",
+        "Series xDrive35d",
+        "Series xDrive48i",
+        "Series xDrive50i"
+      ]
+    },
+    "Changan": {
+      "Alsvin": [
+        "1.3L MT Comfort",
+        "1.5L DCT Comfort",
+        "1.5L DCT Lumiere"
+      ],
+      "Karvaan": [
+        "Base Model 1.0",
+        "Plus"
+      ]
+    },
+    "Chevrolet": {
+      "Exclusive": [
+        "LS 0.8"
+      ],
+      "Joy": [
+        "1.0",
+        "1.0 CNG"
+      ],
+      "Optra": [
+        "1.4",
+        "1.6 Automatic"
+      ]
+    },
+    "DFSK": {
+      "C37": [
+        "Euro V"
+      ],
+      "Glory": [
+        "580",
+        "580 1.5 CVT",
+        "580 1.8 CVT",
+        "580 Pro"
+      ]
+    },
+    "Daehan": {
+      "Shehzore": [
+        "Pickup 2.6"
+      ]
+    },
+    "Daewoo": {
+      "Racer": [
+        "1.5 GTi",
+        "Base Grade 1.5"
+      ]
+    },
+    "Daihatsu": {
+      "Atrai": [
+        "Wagon",
+        "Wagon CUSTOM TURBO R",
+        "Wagon CUSTOM TURBO R BLACK EDITION",
+        "Wagon CUSTOM TURBO RS",
+        "Wagon CUSTOM TURBO RS LIMITED"
+      ],
+      "Boon": [
+        "1.0 CL",
+        "1.0 CL Limited",
+        "1.0 CX",
+        "1.0 X4",
+        "1.3 CX"
+      ],
+      "Cast": [
+        "Activa G SA III",
+        "Activa G Turbo",
+        "Activa X",
+        "Activa X SA III",
+        "Sport Turbo SA III",
+        "Style G SA III",
+        "Style G Turbo",
+        "Style X",
+        "Style X SA III"
+      ],
+      "Copen": [
+        "10th Anniversary Edition",
+        "Active Top",
+        "Cero",
+        "Leather Package",
+        "Robe",
+        "Robe S",
+        "Ultimate Edition II",
+        "Ultimate Edition S",
+        "X-Play"
+      ],
+      "Cuore": [
+        "CL",
+        "CL Eco",
+        "CX",
+        "CX Automatic",
+        "CX Eco",
+        "CX Ecomatic"
+      ],
+      "Esse": [
+        "Custom",
+        "D",
+        "D Selection",
+        "Eco",
+        "L",
+        "VS Memorial Edition",
+        "X",
+        "X Special"
+      ],
+      "Hijet": [
+        "Cruise",
+        "Cruise Turbo",
+        "Deluxe",
+        "Special"
+      ],
+      "Mira": [
+        "B",
+        "Cocoa",
+        "Cocoa PLUS G",
+        "Cocoa PLUS L",
+        "Cocoa PLUS X",
+        "Custom L",
+        "Custom RS",
+        "Custom X",
+        "ES",
+        "G SA",
+        "G SA III",
+        "G Smart Drive Package",
+        "Gino",
+        "Gino L",
+        "Gino PREMIUM X",
+        "Gino X",
+        "L",
+        "L SA",
+        "TX",
+        "TX Special",
+        "X",
+        "X Limited",
+        "X Limited ER",
+        "X Limited Smart Drive Package",
+        "X Memorial Edition",
+        "X SA",
+        "X Special"
+      ],
+      "Move": [
+        "Conte",
+        "Conte CUSTOM G",
+        "Conte G",
+        "Conte G NAVI",
+        "Conte L",
+        "Conte L LIMITED",
+        "Conte X SPECIAL",
+        "Custom G",
+        "Custom L",
+        "Custom R VS",
+        "Custom RS",
+        "Custom RS SA",
+        "Custom X",
+        "Custom X Limited",
+        "Custom X SA",
+        "L",
+        "Latte COOL TURBO",
+        "X",
+        "X Limited",
+        "X Turbo"
+      ],
+      "Tanto": [
+        "Custom L",
+        "Custom RS",
+        "Custom X",
+        "Custom X SA",
+        "Custom X Top Edition Limited SA III",
+        "G",
+        "G SA",
+        "L",
+        "X"
+      ],
+      "Terios": [
+        "4x2 Automatic",
+        "4x4",
+        "Kid",
+        "Kid Custom L",
+        "Kid Custom Memorial Edition",
+        "Kid Custom X",
+        "Kid L",
+        "Kid X"
+      ]
+    },
+    "FAW": {
+      "Carrier": [
+        "Deckless",
+        "Flatbed",
+        "Standard"
+      ],
+      "Sirius": [
+        "S80",
+        "S80 Grand 1.5"
+      ],
+      "V2": [
+        "VCT-i"
+      ],
+      "X-PV": [
+        "Basic",
+        "Dual AC",
+        "Power Edition",
+        "Standard"
+      ]
+    },
+    "Ford": {
+      "F": [
+        "150",
+        "150 Raptor 3.3L",
+        "150 Raptor 3.5L Eco Boost",
+        "150 Raptor 5.0L",
+        "150 Shelby Supercharged"
+      ]
+    },
+    "Honda": {
+      "Accord": [
+        "1.5L VTEC Turbo",
+        "2.4E",
+        "2.4IL",
+        "24TL",
+        "24TL Sports Style",
+        "CF3",
+        "CL7",
+        "CL9",
+        "EX",
+        "Euro R",
+        "Hybrid",
+        "Tourer 2.4 TYPE S",
+        "Tourer 2.4E",
+        "Type S",
+        "Type S Advance Package",
+        "VTi 2.4"
+      ],
+      "Acty": [
+        "Basegrade"
+      ],
+      "Airwave": [
+        "M",
+        "M S Package",
+        "ST"
+      ],
+      "BR-V": [
+        "i-VTEC",
+        "i-VTEC MT",
+        "i-VTEC S"
+      ],
+      "CR-Z": [
+        "Sports Hybrid",
+        "Sports Hybrid Alpha",
+        "Sports Hybrid Alpha Master Label",
+        "Sports Hybrid Base Grade (Metallic Color)",
+        "Sports Hybrid Base Grade (Solid Color)",
+        "Sports Hybrid Base Grade Manual",
+        "Sports Hybrid Japan Car Of The Year Memorial"
+      ],
+      "City": [
+        "1.3 i-VTEC",
+        "1.3 i-VTEC Prosmatec",
+        "1.5 i-VTEC",
+        "1.5 i-VTEC Prosmatec",
+        "Aspire 1.3 i-VTEC",
+        "Aspire 1.5 i-VTEC",
+        "Aspire Prosmatec 1.3 i-VTEC",
+        "Aspire Prosmatec 1.5 i-VTEC",
+        "EXi",
+        "EXi Neo 1.5",
+        "EXi S",
+        "EXi S Automatic",
+        "VTEC Steermatic",
+        "i-DSI",
+        "i-DSI Vario"
+      ],
+      "Civic": [
+        "1.5 RS Turbo",
+        "1.5 VTEC Turbo Oriel",
+        "1.8 i-VTEC CVT",
+        "EL",
+        "EX",
+        "EXi",
+        "EXi Automatic",
+        "EXi Prosmatec",
+        "GL",
+        "Hybrid",
+        "Hybrid Base Grade",
+        "Hybrid MX",
+        "Hybrid MXB",
+        "Hybrid MXST",
+        "LXi",
+        "Oriel 1.8 i-VTEC CVT",
+        "Oriel Prosmatec UG",
+        "Turbo 1.5 VTEC CVT",
+        "Type R",
+        "VTi 1.6",
+        "VTi 1.8 i-VTEC",
+        "VTi Automatic 1.6",
+        "VTi Oriel 1.6",
+        "VTi Oriel 1.8 i-VTEC",
+        "VTi Oriel Automatic 1.6",
+        "VTi Oriel Prosmatec 1.6",
+        "VTi Oriel Prosmatec 1.8 i-VTEC",
+        "VTi Oriel UG 1.6",
+        "VTi Oriel UG Prosmatec 1.6",
+        "VTi Prosmatec 1.6",
+        "VTi Prosmatec 1.8 i-VTEC"
+      ],
+      "Cross": [
+        "Road",
+        "Road 1.8 L X PACKAGE",
+        "Road 1.8L",
+        "Road 1.8X"
+      ],
+      "Fit": [
+        "1.3 Hybrid 10th Anniversary",
+        "1.3 Hybrid Base Grade",
+        "1.3 Hybrid Navi Premium Selection",
+        "1.5 Hybrid Base Grade",
+        "1.5 Hybrid F Package",
+        "1.5 Hybrid L Package",
+        "1.5 Hybrid RS",
+        "1.5 Hybrid S Package",
+        "1.5 Hybrid Smart Selection",
+        "13G",
+        "13G F Package",
+        "13G Highway Edition",
+        "13G L Package",
+        "13G Smart Style Edition",
+        "Aria",
+        "Aria 1.5W",
+        "G",
+        "RS",
+        "She S",
+        "Shuttle Hybrid",
+        "Shuttle Hybrid X",
+        "Shuttle Hybrid Z",
+        "X",
+        "X L Package"
+      ],
+      "Freed": [
+        "+ Hybrid B",
+        "+ Hybrid EX",
+        "+ Hybrid G Honda Sensing",
+        "G",
+        "G AERO",
+        "G AERO HIGHWAY EDITION",
+        "Hybrid",
+        "Hybrid B",
+        "Hybrid EX",
+        "Hybrid G Honda Sensing",
+        "Hybrid Modulo X Honda Sensing"
+      ],
+      "Grace": [
+        "Hybrid",
+        "Hybrid DX",
+        "Hybrid EX",
+        "Hybrid LX"
+      ],
+      "Insight": [
+        "Exclusive",
+        "Exclusive XG",
+        "Exclusive XL",
+        "Exclusive XL INTER NAVI SELECT",
+        "G",
+        "HDD Navi Special Edition",
+        "LS"
+      ],
+      "Life": [
+        "C",
+        "C Special Edition Comfort Special",
+        "Comfort Special",
+        "Diva",
+        "Diva Smart Style",
+        "Diva Turbo Smart Style",
+        "F",
+        "G Comfort Select",
+        "Pastel HID Special",
+        "Pastel Turbo",
+        "Special"
+      ],
+      "N": [
+        "Box",
+        "Box 2 Tone Color Style - G L Package",
+        "Box 2 Tone Color Style - G SS Package",
+        "Box 2Tone Color Style - G Turbo SS Package",
+        "Box 2Tone Color Style G Turbo Package",
+        "Box C",
+        "Box Custom",
+        "Box Custom G",
+        "Box Custom G-L PACKAGE",
+        "Box Custom G-TURBO PACKAGE",
+        "Box G",
+        "Box G - Turbo L Package",
+        "Box G Turbo SS Package",
+        "Box G-L Package",
+        "Box Plus 2TONE COLOR STYLE G-TURBO PACKAGE",
+        "Box Plus Custom G-L PACKAGE",
+        "Box Plus Custom G-TURBO PACKAGE",
+        "Box Plus G",
+        "Box Slash",
+        "Box Slash G",
+        "Box Slash G L Package",
+        "Box Slash G Turbo L Package",
+        "Box Slash X Turbo Package",
+        "One",
+        "One G",
+        "One G L Package",
+        "One G Lowdown Basic",
+        "One Premium",
+        "One Premium SS Brown Style Package",
+        "One Premium Tourer",
+        "One SS Brown Style Package",
+        "One Tourer",
+        "Wgn",
+        "Wgn C",
+        "Wgn Custom G",
+        "Wgn Custom G L Package",
+        "Wgn Custom G Turbo",
+        "Wgn G",
+        "Wgn G A Package",
+        "Wgn G L Package",
+        "Wgn G Turbo"
+      ],
+      "Vamos": [
+        "G",
+        "Hobio",
+        "Hobio G",
+        "Hobio L",
+        "L STYLISH PACKAGE",
+        "SPECIAL"
+      ],
+      "Vezel": [
+        "G",
+        "Hybrid RS Honda Sensing",
+        "Hybrid X",
+        "Hybrid X Honda Sensing",
+        "Hybrid X L Package",
+        "Hybrid X Style Edition",
+        "Hybrid Z",
+        "Hybrid Z Honda Sensing",
+        "Hybrid Z Style Edition",
+        "S",
+        "X",
+        "X Honda Sensing"
+      ],
+      "Zest": [
+        "Spark",
+        "Spark G",
+        "Spark G Turbo",
+        "Spark W",
+        "Spark W Turbo",
+        "Sports G Turbo"
+      ]
+    },
+    "Hyundai": {
+      "Elantra": [
+        "GLS"
+      ],
+      "Excel": [
+        "Basegrade"
+      ],
+      "Santro": [
+        "Club",
+        "Club GV",
+        "Exec",
+        "Exec GV",
+        "Plus",
+        "Prime",
+        "Prime GV"
+      ],
+      "Shehzore": [
+        "Pickup H-100",
+        "Pickup H-100 (Flat Bed)",
+        "Pickup H-100 (With Deck and Side Wall)"
+      ],
+      "Tucson": [
+        "1.6 GDI S 2WD",
+        "AWD A/T Ultimate",
+        "FWD A/T GLS Sport"
+      ]
+    },
+    "Isuzu": {
+      "D-Max": [
+        "Hi Lander 4x4 Double Cab Standard",
+        "V-Cross Automatic 3.0"
+      ]
+    },
+    "JW": {
+      "Forland": [
+        "Bravo",
+        "Bravo 1.0",
+        "Bravo 3.0+"
+      ]
+    },
+    "KIA": {
+      "Grand": [
+        "Carnival",
+        "Carnival EX",
+        "Carnival GLS",
+        "Carnival GLS+",
+        "Carnival LX"
+      ],
+      "Picanto": [
+        "1.0",
+        "1.0 AT",
+        "1.0 MT"
+      ],
+      "Pride": [
+        "1.1",
+        "1.3"
+      ],
+      "Sorento": [
+        "2.4 AWD",
+        "2.4 FWD",
+        "3.5 FWD"
+      ],
+      "Spectra": [
+        "1.5",
+        "1.6",
+        "Wing"
+      ],
+      "Sportage": [
+        "2.0 EX 4x4 Automatic",
+        "2.0 LX 4x4",
+        "2.0 LX 4x4 Automatic",
+        "AWD",
+        "Alpha",
+        "FWD"
+      ]
+    },
+    "Land": {
+      "Rover": [
+        "Defender",
+        "Defender 110 SW",
+        "Defender 130",
+        "Defender 90 SW",
+        "Discovery",
+        "Freelander",
+        "Freelander 2 3.2 i6 HSE",
+        "Freelander 2 HSE",
+        "Freelander 2 SE"
+      ]
+    },
+    "Lexus": {
+      "CT200h": [
+        "Base Model",
+        "F Sport",
+        "Version C",
+        "Version L"
+      ],
+      "LX": [
+        "Series",
+        "Series LX470",
+        "Series LX570"
+      ],
+      "RX": [
+        "Series",
+        "Series 300",
+        "Series 400H",
+        "Series 450H"
+      ]
+    },
+    "MG": {
+      "HS": [
+        "1.5 Turbo"
+      ],
+      "ZS": [
+        "1.5L",
+        "EV"
+      ]
+    },
+    "Mazda": {
+      "Carol": [
+        "Eco",
+        "Eco L",
+        "Eco S",
+        "G",
+        "GF",
+        "GII",
+        "GL",
+        "GS",
+        "GX",
+        "XS"
+      ],
+      "Flair": [
+        "Custom Style",
+        "Custom Style XS",
+        "Wagon",
+        "Wagon iS LIMITED",
+        "XG",
+        "XS"
+      ],
+      "RX8": [
+        "Base Grade",
+        "Rotary Engine 40TH Anniversary",
+        "Type E",
+        "Type E Sport Prestige Limited II",
+        "Type S"
+      ],
+      "Scrum": [
+        "BUSTER",
+        "PA",
+        "PC",
+        "Wagon",
+        "Wagon PX",
+        "Wagon PX TURBO",
+        "Wagon PZ TURBO",
+        "Wagon PZ TURBO SPECIAL PACKAGE"
+      ]
+    },
+    "Mercedes": {
+      "Benz": [
+        "200 D",
+        "200 T",
+        "250 D",
+        "A Class",
+        "C Class",
+        "C Class C180",
+        "C Class C180 AMG",
+        "C Class C180 Avantgarde",
+        "C Class C180 Exclusive",
+        "C Class C200",
+        "C Class C200 CDI",
+        "C Class C220",
+        "C Class C240",
+        "C Class C250",
+        "C Class C280",
+        "C Class Coupe C200",
+        "C Class Estate",
+        "C Class Estate C180",
+        "CLA Class CLA180",
+        "CLA Class CLA200",
+        "CLK Class CLK200 Kompressor",
+        "CLK Class CLK200 Kompressor Cabriolet",
+        "CLS Class CLS350",
+        "CLS Class CLS500",
+        "E Class",
+        "E Class Cabriolet E 200",
+        "E Class Cabriolet E 250",
+        "E Class Coupe E 200",
+        "E Class E 180",
+        "E Class E 180 Exclusive",
+        "E Class E 250 CDI",
+        "E Class E 350e AMG Premium Plus",
+        "E Class E 500",
+        "E Class E190",
+        "E Class E200",
+        "E Class E200 AMG",
+        "E Class E200 Avantgarde",
+        "E Class E200 Exclusive",
+        "E Class E220",
+        "E Class E220 CDI",
+        "E Class E230",
+        "E Class E240",
+        "E Class E250",
+        "E Class E250 Avantgarde",
+        "E Class E270 CDI",
+        "E Class E280",
+        "E Class E300",
+        "E Class E320",
+        "E Class Estate",
+        "G Class",
+        "GLA Class 200",
+        "M Class ML 350",
+        "Mb140",
+        "Other",
+        "S Class",
+        "S Class 500SE",
+        "S Class S 320",
+        "S Class S280",
+        "S Class S350",
+        "S Class S400 Hybrid",
+        "S Class S400L Hybrid",
+        "S Class S500",
+        "S Class S500L LIM",
+        "SLK Class",
+        "SLK Class SLK200",
+        "SLK Class SLK230 Kompressor",
+        "Smart",
+        "Smart Forfour",
+        "Smart Fortwo",
+        "Sprinter",
+        "Vito"
+      ]
+    },
+    "Mitsubishi": {
+      "EK": [
+        "Custom",
+        "Custom G",
+        "Custom M",
+        "Custom T",
+        "Space Custom"
+      ],
+      "Ek": [
+        "Sport",
+        "Wagon",
+        "Wagon E",
+        "Wagon E e-Assist",
+        "Wagon G",
+        "Wagon G Safety Package",
+        "Wagon G Safety Plus Edition",
+        "Wagon GS",
+        "Wagon Limited",
+        "Wagon M",
+        "Wagon M e-Assist",
+        "Wagon MS",
+        "Wagon T Safety Package"
+      ],
+      "Galant": [
+        "1.6 GLX",
+        "1.8 VX",
+        "2.4 GDI",
+        "2.5 VR-4",
+        "Base Grade 1.8",
+        "Base Grade 1.8D",
+        "Base Grade 2.0D"
+      ],
+      "L200": [
+        "2.5 D/C",
+        "2.5 D/C Turbo",
+        "2.8 GL D/C",
+        "2.8 GLX D/C"
+      ],
+      "Lancer": [
+        "Evolution",
+        "GL",
+        "GLX 1.3",
+        "GLX 1.5",
+        "GLX 1.6",
+        "GLX Automatic 1.3",
+        "GLX Automatic 1.6",
+        "GLX SR 1.6",
+        "GLX SR Automatic 1.6"
+      ],
+      "Minicab": [
+        "Bravo"
+      ],
+      "Mirage": [
+        "1.0 G",
+        "1.0 M",
+        "1.0 S"
+      ],
+      "Pajero": [
+        "Evolution",
+        "Exceed 2.4",
+        "Exceed 2.5D",
+        "Exceed 2.8D",
+        "Exceed 3.5",
+        "Exceed Automatic 2.8D",
+        "GLS 2.8D",
+        "GLS 3.5",
+        "GLX 2.8D",
+        "GLX 3.2D",
+        "GLX 3.5",
+        "GR 3.2D",
+        "Mini",
+        "Mini Active Field Edition",
+        "Mini Limited",
+        "Mini VR",
+        "Mini XR",
+        "Mini ZR",
+        "Short ZR",
+        "Super Exceed 3.0"
+      ]
+    },
+    "Nissan": {
+      "AD": [
+        "Van",
+        "Van 1.3 DX",
+        "Van 1.3 GX",
+        "Van 1.5 DX",
+        "Van 1.5 GX"
+      ],
+      "Bluebird": [
+        "Sylphy",
+        "Sylphy 15M Four",
+        "Sylphy 15S"
+      ],
+      "Clipper": [
+        "AXIS",
+        "E",
+        "E Aero Version",
+        "E Four",
+        "E Four Aero Version",
+        "E Four Special Pack",
+        "E Special Pack",
+        "G",
+        "G Aero Version",
+        "G Four"
+      ],
+      "Dayz": [
+        "Bolero J",
+        "Bolero S",
+        "Bolero X",
+        "Highway Star",
+        "J",
+        "S",
+        "X"
+      ],
+      "Juke": [
+        "15RS",
+        "15RS Type V",
+        "15RX",
+        "15RX Premium Personalize Package",
+        "15RX Type V",
+        "15RX Urban Selection",
+        "16GT",
+        "16GT Four Premium Personalized Package"
+      ],
+      "March": [
+        "12S V PACKAGE",
+        "14E",
+        "14G",
+        "Bolero"
+      ],
+      "Moco": [
+        "Dolce G",
+        "G",
+        "G Four Aero Style Plus Navi",
+        "S",
+        "S Four",
+        "X",
+        "X Four",
+        "X Idling Stop",
+        "X Idling Stop Aero Style"
+      ],
+      "Note": [
+        "1.5 RIDER BLACK LINE",
+        "15 BROWNIE INTERIOR",
+        "15M KAGAYAKI EDITION",
+        "E",
+        "MEDALIST",
+        "RIDER",
+        "RIDER DIG-S",
+        "S",
+        "X",
+        "X DIG-S",
+        "X FOUR"
+      ],
+      "Otti": [
+        "E",
+        "RX",
+        "RX Four",
+        "RX Four Slide",
+        "Rider",
+        "S"
+      ],
+      "Patrol": [
+        "4.2 SGL"
+      ],
+      "Roox": [
+        "E",
+        "G",
+        "G LIMITED",
+        "HIGHWAY STAR TURBO",
+        "HIGHWAY STAR TURBO URBAN SELECTION",
+        "HIGHWAY STAR URBAN SELECTION"
+      ],
+      "Sunny": [
+        "EX Saloon 1.3",
+        "EX Saloon 1.3 (CNG)",
+        "EX Saloon 1.6",
+        "EX Saloon 1.6 (CNG)",
+        "EX Saloon Automatic 1.3",
+        "EX Saloon Automatic 1.6",
+        "GL",
+        "IDLX",
+        "JX",
+        "LX",
+        "Super Saloon 1.6",
+        "Super Saloon 1.6 (CNG)",
+        "Super Saloon Automatic 1.6"
+      ],
+      "Tiida": [
+        "15G",
+        "15S",
+        "Latio"
+      ],
+      "Wingroad": [
+        "15M",
+        "15M Authentic",
+        "15M Four Plus Navi HDD Safety",
+        "Rider 1.5"
+      ]
+    },
+    "Porsche": {
+      "Cayenne": [
+        "Hybrid",
+        "S 4.5",
+        "S E-Hybrid",
+        "S E-Hybrid Platinum Edition",
+        "Turbo S"
+      ]
+    },
+    "Prince": {
+      "Pearl": [
+        "MT"
+      ]
+    },
+    "Proton": {
+      "X70": [
+        "Executive AWD",
+        "Premium FWD"
+      ]
+    },
+    "Range": {
+      "Rover": [
+        "Autobiography",
+        "Evoque",
+        "Evoque Autobiography",
+        "Evoque Dynamic",
+        "Evoque Prestige",
+        "Evoque Pure",
+        "Hse 4.6",
+        "Other",
+        "Sport",
+        "Sport 4.4 V8",
+        "Sport HSE",
+        "Sport Supercharged 4.2 V8",
+        "Sport TDV6",
+        "Vogue",
+        "Vogue 4.4 V8",
+        "Vogue Autobiography",
+        "Vogue P400e",
+        "Vogue Supercharged 4.2 V8",
+        "Vogue Supercharged 5.0 V8"
+      ]
+    },
+    "Subaru": {
+      "Pleo": [
+        "A",
+        "Custom R",
+        "Custom RS",
+        "F",
+        "F SPECIAL",
+        "L",
+        "L LIMITED"
+      ],
+      "Stella": [
+        "CUSTOM",
+        "CUSTOM RS",
+        "G",
+        "G Smart Assist",
+        "L",
+        "L Smart Assist",
+        "LS"
+      ]
+    },
+    "Suzuki": {
+      "APV": [
+        "GLX",
+        "GLX (CNG)"
+      ],
+      "Alto": [
+        "E",
+        "E Manual",
+        "ECO-L",
+        "ECO-S",
+        "EII",
+        "F",
+        "F Manual",
+        "G",
+        "G4",
+        "GII",
+        "L",
+        "Lapin",
+        "Lapin 10th Anniversary Limited",
+        "Lapin G",
+        "Lapin G Edition",
+        "Lapin L",
+        "Lapin LIMITED",
+        "Lapin XL",
+        "Memorial of the 30th Birth Anniversary",
+        "S Package",
+        "TURBO RS",
+        "VP",
+        "VS",
+        "VX",
+        "VX (CNG)",
+        "VXL",
+        "VXR",
+        "VXR (CNG)",
+        "X"
+      ],
+      "Baleno": [
+        "GL",
+        "GLi",
+        "GLi P",
+        "GTi 1.6",
+        "GXi",
+        "JXL",
+        "JXR",
+        "Sport"
+      ],
+      "Bolan": [
+        "Cargo Van Euro ll",
+        "GL",
+        "VX",
+        "VX (CNG)",
+        "VX Euro II"
+      ],
+      "Carry": [
+        "Standard"
+      ],
+      "Cervo": [
+        "G",
+        "G Limited",
+        "SR"
+      ],
+      "Ciaz": [
+        "Automatic",
+        "Manual"
+      ],
+      "Cultus": [
+        "Auto Gear Shift",
+        "EURO II",
+        "Euro II (CNG)",
+        "Limited Edition",
+        "VX",
+        "VX (CNG)",
+        "VXL",
+        "VXL (CNG)",
+        "VXLi",
+        "VXLi (CNG)",
+        "VXR",
+        "VXR (CNG)",
+        "VXRi",
+        "VXRi (CNG)"
+      ],
+      "Every": [
+        "GA",
+        "Join",
+        "Join Turbo",
+        "PA",
+        "PC",
+        "PU",
+        "Wagon",
+        "Wagon JP",
+        "Wagon JP Turbo",
+        "Wagon JP Turbo Limited",
+        "Wagon PZ Turbo",
+        "Wagon PZ Turbo Special"
+      ],
+      "Hustler": [
+        "A",
+        "G",
+        "G Turbo",
+        "X",
+        "X Turbo"
+      ],
+      "Jimny": [
+        "GA MT",
+        "JLDX",
+        "LANDVENTURE",
+        "SJ10",
+        "Sierra",
+        "Sierra BASEGRADE",
+        "Sierra LAND VENTURE",
+        "Sierra WILD WIND",
+        "Sierra X-ADVENTURE",
+        "WILD WIND",
+        "X-ADVENTURE XA"
+      ],
+      "Kei": [
+        "A",
+        "B Turbo"
+      ],
+      "Khyber": [
+        "GA",
+        "Limited Edition",
+        "Plus"
+      ],
+      "Liana": [
+        "AXi",
+        "Eminent",
+        "Eminent Automatic",
+        "LXi",
+        "LXi (CNG)",
+        "LXi Sport",
+        "RXi",
+        "RXi (CNG)"
+      ],
+      "MR": [
+        "Wagon",
+        "Wagon 10TH ANNIVERSARY LIMITED",
+        "Wagon ECO-X",
+        "Wagon G",
+        "Wagon L",
+        "Wagon WIT GS",
+        "Wagon WIT LIMITED",
+        "Wagon WIT TS",
+        "Wagon X",
+        "Wagon X IDLING STOP",
+        "Wagon X SELECTION"
+      ],
+      "Margalla": [
+        "GL",
+        "GL Plus",
+        "GLX"
+      ],
+      "Mega": [
+        "Carry Xtra",
+        "Carry Xtra Manual"
+      ],
+      "Mehran": [
+        "VX",
+        "VX (CNG)",
+        "VX Euro II",
+        "VX Euro II (CNG)",
+        "VX Euro II Limited Edition",
+        "VXR",
+        "VXR (CNG)",
+        "VXR Euro II",
+        "VXR Euro II (CNG)"
+      ],
+      "Potohar": [
+        "Basegrade"
+      ],
+      "Ravi": [
+        "Euro ll",
+        "PICKUP STD VX",
+        "STD VX (CNG)"
+      ],
+      "Spacia": [
+        "T",
+        "X"
+      ],
+      "Swift": [
+        "DLX 1.3",
+        "DLX 1.3 Navigation",
+        "DLX Automatic 1.3",
+        "DLX Automatic 1.3 Navigation",
+        "DX 1.3",
+        "RS 1.0",
+        "RS 1.2",
+        "Sport 1.6",
+        "Sport F Limited 1.6",
+        "XG 1.2",
+        "XG 1.3",
+        "XG L Package 1.3",
+        "XL 1.2",
+        "XS 1.2"
+      ],
+      "Vitara": [
+        "GL+ 1.6",
+        "GLX 1.6",
+        "XL 7"
+      ],
+      "Wagon": [
+        "R",
+        "R AGS",
+        "R FA",
+        "R FT Limited",
+        "R FX",
+        "R FX Idling Stop",
+        "R FX Limited",
+        "R FX-S Limited",
+        "R Hybrid FZ",
+        "R Limited",
+        "R Stingray J Style",
+        "R Stingray Limited",
+        "R Stingray T",
+        "R Stingray X",
+        "R VX",
+        "R VXL",
+        "R VXR"
+      ]
+    },
+    "Toyota": {
+      "Allion": [
+        "A15",
+        "A15 G PACKAGE SPECIAL EDITION",
+        "A15 G Package",
+        "A18",
+        "A18 G Package"
+      ],
+      "Aqua": [
+        "Crossover",
+        "G",
+        "G GR Sports",
+        "G GS",
+        "G LED Soft Leather Selection",
+        "G Sports",
+        "L",
+        "S",
+        "X Urban",
+        "X Urban Solid"
+      ],
+      "Avanza": [
+        "Standard 1.5",
+        "Up Spec 1.5"
+      ],
+      "Aygo": [
+        "Standard"
+      ],
+      "Belta": [
+        "G 1.3",
+        "X 1.0",
+        "X 1.3",
+        "X Business A Package 1.0",
+        "X Business A Package 1.3",
+        "X Business B Package 1.0",
+        "X Business B Package 1.3",
+        "X L Package 1.3",
+        "X S Package 1.0",
+        "X S Package 1.3"
+      ],
+      "C-HR": [
+        "1.2 Turbo",
+        "1.8 Hybrid",
+        "G 1.8",
+        "S 1.8"
+      ],
+      "Camry": [
+        "G",
+        "G FOUR LIMITED EDITION",
+        "G LIMITED EDITION",
+        "High Grade",
+        "Hybrid",
+        "Up-Spec Automatic 2.4"
+      ],
+      "Coaster": [
+        "26 Seater F/L",
+        "30 Seater F/L"
+      ],
+      "Corolla": [
+        "2.0D",
+        "2.0D Limited",
+        "2.0D Saloon",
+        "2.0D Saloon SR",
+        "2.0D Special Edition",
+        "Altis 1.6",
+        "Altis 1.8",
+        "Altis Automatic 1.6",
+        "Altis Automatic 1.8",
+        "Altis CVT-i 1.8",
+        "Altis Cruisetronic 1.6",
+        "Altis Cruisetronic 1.8",
+        "Altis Grande 1.8",
+        "Altis Grande CVT-i 1.8",
+        "Altis Grande X CVT-i 1.8 Beige Interior",
+        "Altis Grande X CVT-i 1.8 Black Interior",
+        "Altis Manual 1.6",
+        "Altis SR 1.6",
+        "Altis SR 1.8",
+        "Altis SR Cruisetronic 1.6",
+        "Altis SR Cruisetronic 1.8",
+        "Altis Sportivo 1.6",
+        "Altis Sportivo Automatic 1.6",
+        "Altis X 1.8",
+        "Altis X Automatic 1.6",
+        "Altis X CVT-i 1.8",
+        "Altis X Manual 1.6",
+        "Assista",
+        "Assista X",
+        "Axio",
+        "Axio G",
+        "Axio G Kurashiko",
+        "Axio Hybrid 1.5",
+        "Axio Luxel 1.5",
+        "Axio Luxel 1.8",
+        "Axio Luxel Alpha Edition 1.8",
+        "Axio X 1.3",
+        "Axio X 1.5",
+        "Axio X HID Extra Limited 1.5",
+        "Axio X HID Limited 1.5",
+        "Axio X Special Edition 1.5",
+        "Cross",
+        "DX",
+        "Fielder",
+        "Fielder G",
+        "Fielder G Aerotourer",
+        "Fielder Hybrid",
+        "Fielder Hybrid G",
+        "Fielder Hybrid G Aerotourer",
+        "Fielder Hybrid G WB",
+        "Fielder S",
+        "Fielder S Aerotourer",
+        "Fielder X",
+        "Fielder X 202",
+        "Fielder X G Edition",
+        "Fielder X HID Extra Limited",
+        "Fielder X Light",
+        "Fielder X Special Edition",
+        "G",
+        "G L Package 1.5",
+        "GL",
+        "GLi 1.3",
+        "GLi 1.3 VVTi",
+        "GLi 1.3 VVTi Ecotec",
+        "GLi 1.3 VVTi Special Edition",
+        "GLi 1.6",
+        "GLi Automatic 1.3 VVTi",
+        "GLi Automatic 1.6 VVTi",
+        "GLi Automatic Limited Edition 1.6 VVTi",
+        "GLi Limited Edition 1.3 VVTi",
+        "GLi Special Edition 1.6",
+        "LX Limited 1.3",
+        "LX Limited 1.5",
+        "Luxel",
+        "Luxel Premium Edition",
+        "SE",
+        "SE Limited",
+        "SE Saloon",
+        "SE Saloon Automatic",
+        "TX",
+        "X 1.3",
+        "X 1.5",
+        "X Assista Package 1.5",
+        "X HID 40th Anniversary Limited 1.5",
+        "X HID Limited 1.5",
+        "X L Package 1.3",
+        "XE",
+        "XE Limited",
+        "XE-G",
+        "XL",
+        "XLi",
+        "XLi Automatic",
+        "XLi VVTi",
+        "XLi VVTi Ecotec",
+        "XLi VVTi Limited Edition"
+      ],
+      "Corona": [
+        "DX",
+        "EX Saloon",
+        "EX Saloon G"
+      ],
+      "Crown": [
+        "Athlete",
+        "Athlete Anniversary Edition",
+        "Athlete G Package",
+        "Athlete G-T",
+        "Athlete Premium",
+        "Athlete S Package",
+        "Royal",
+        "Royal Saloon",
+        "Royal Saloon G",
+        "Royal Saloon Premium",
+        "Super Deluxe",
+        "Super Select"
+      ],
+      "Duet": [
+        "S",
+        "V",
+        "X"
+      ],
+      "Estima": [
+        "AERAS",
+        "AERAS G Package",
+        "AERAS Leather Package",
+        "G",
+        "Hybrid",
+        "X"
+      ],
+      "Fortuner": [
+        "2.7 G",
+        "2.7 VVTi",
+        "2.8 Sigma 4",
+        "TRD Sportivo"
+      ],
+      "Hiace": [
+        "DX",
+        "GL",
+        "Grand Cabin",
+        "Hi Roof 2.5 Up spec",
+        "High Roof Commuter",
+        "High Roof Tourer",
+        "High-Roof 3.0",
+        "Luxury Wagon High Grade",
+        "Mid-Roof 2.7",
+        "Standard 2.5",
+        "Standard 2.7",
+        "Standard 3.0",
+        "Standard Roof",
+        "TRH 214",
+        "TRH 219",
+        "TRH 224",
+        "TRH 228",
+        "TRH 229",
+        "Up Spec 2.7"
+      ],
+      "Hilux": [
+        "4X2 Single Cab Deckless",
+        "4x2 Single Cab Standard",
+        "4x2 Single Cab Up Spec",
+        "4x4 Double Cab 3.0 L",
+        "4x4 Double Cab Standard",
+        "4x4 Single Cab Standard 2.8",
+        "4x4 Single Cab Standard 3.0",
+        "D-4D",
+        "D-4D Automatic",
+        "Double Cab",
+        "Invincible",
+        "Invincible X",
+        "Revo G 2.8",
+        "Revo G 3.0",
+        "Revo G Automatic 2.8",
+        "Revo G Automatic 3.0",
+        "Revo V Automatic 2.8",
+        "Revo V Automatic 3.0",
+        "SR5(4x4)",
+        "Single Cab",
+        "Tiger",
+        "Vigo Champ G",
+        "Vigo Champ GX",
+        "Vigo Champ TRD Sportivo",
+        "Vigo Champ V",
+        "Vigo G",
+        "Vigo V"
+      ],
+      "Land": [
+        "Cruiser",
+        "Cruiser AX",
+        "Cruiser AX G 60th Black Leather Selection",
+        "Cruiser AX G Selection",
+        "Cruiser Amazon 4.2D",
+        "Cruiser Cygnus",
+        "Cruiser GX",
+        "Cruiser GX 4.2D",
+        "Cruiser GX 4.5",
+        "Cruiser LX Turbo",
+        "Cruiser RKR",
+        "Cruiser VX 4.2D",
+        "Cruiser VX 4.5",
+        "Cruiser VX 4.7",
+        "Cruiser VX Limited 4.2D",
+        "Cruiser VX Limited 4.5",
+        "Cruiser VX Limited 4.7",
+        "Cruiser ZX",
+        "Cruiser ZX 60th Black Leather Selection"
+      ],
+      "Mark": [
+        "II",
+        "II Grande 2.0",
+        "II Grande 2.5",
+        "X",
+        "X 250 G L Package",
+        "X 250G",
+        "X 250G F Package",
+        "X 250G F Package Smart Edition",
+        "X 250G Four Black Leather Limited",
+        "X 250G S Package",
+        "X 300 G S Package",
+        "X 300G",
+        "X 300G Premium",
+        "X Premium"
+      ],
+      "Noah": [
+        "S",
+        "S G EDITION",
+        "S GS",
+        "SI",
+        "X G EDITION",
+        "X L SELECTION",
+        "X SMART EDITION",
+        "X SPECIAL EDITION"
+      ],
+      "Passo": [
+        "+ Hana 1.0",
+        "+ Hana Apricot Collection 1.0",
+        "G 1.0",
+        "G 1.3",
+        "G F Package",
+        "Moda",
+        "Moda G",
+        "Moda S",
+        "Plus Hana C",
+        "X",
+        "X 1.3",
+        "X F Package",
+        "X G Package",
+        "X Irodori",
+        "X Kutsurogi",
+        "X L Package",
+        "X L Package S",
+        "X S",
+        "X V Package"
+      ],
+      "Pixis": [
+        "Epoch",
+        "Epoch B",
+        "Epoch D",
+        "Epoch G",
+        "Epoch GSA",
+        "Epoch L",
+        "Epoch X",
+        "Space",
+        "Space L",
+        "Van"
+      ],
+      "Platz": [
+        "F 1.0",
+        "F 1.3"
+      ],
+      "Prado": [
+        "4.0 GX",
+        "RX 2.7 (3-Door)",
+        "RZ 3.0D (3-Door)",
+        "RZ 3.4 (3-Door)",
+        "TX 2.7",
+        "TX 3.0D",
+        "TX 4.0",
+        "TX L Package 2.7",
+        "TX Limited 2.7",
+        "TX Limited 3.0D",
+        "TX Limited 3.4",
+        "TZ 3.0D",
+        "TZ 3.4",
+        "TZ 4.0",
+        "TZ G 3.4",
+        "TZ G 4.0",
+        "Turbo 2.7",
+        "Turbo 2.7 A/T",
+        "VX 3.0"
+      ],
+      "Premio": [
+        "F 1.5",
+        "F EX Package 1.5",
+        "F L Package 1.5",
+        "F L Package Prime Green Selection 1.5",
+        "F L Package Prime Selection 1.5",
+        "F Prime Selection 1.5",
+        "F Version C 1.5",
+        "G 2.0",
+        "G EX Package 2.0",
+        "G Superior 2.0",
+        "G Superior Package 2.0",
+        "X 1.8",
+        "X EX 1.8",
+        "X EX Package 1.8",
+        "X L 1.8",
+        "X L Package 1.8",
+        "X L Package Prime Selection 1.8",
+        "X Prime Selection 1.8",
+        "X Version C 1.8"
+      ],
+      "Prius": [
+        "A",
+        "A Premium",
+        "A Premium Touring Selection",
+        "A Touring Selection",
+        "Alpha",
+        "Alpha G",
+        "Alpha G Touring",
+        "Alpha S",
+        "Alpha S L Selection",
+        "Alpha S Touring",
+        "Alpha S Touring Selection GR Sport",
+        "E",
+        "EX 1.5",
+        "G 1.5",
+        "G 1.8",
+        "G LED Edition 1.8",
+        "G Touring Selection 1.5",
+        "G Touring Selection 1.8",
+        "G Touring Selection Leather Package 1.5",
+        "G Touring Selection Leather Package 1.8",
+        "L 1.8",
+        "PHV (Plug In Hybrid)",
+        "S",
+        "S 1.5",
+        "S 1.8",
+        "S 10TH Anniversary Edition 1.5",
+        "S LED Edition 1.8",
+        "S My Coorde 1.8",
+        "S Standard Package 1.5",
+        "S Touring Selection",
+        "S Touring Selection 1.5",
+        "S Touring Selection 1.8",
+        "S Touring Selection GS 1.8",
+        "S Touring Selection My Coorde 1.8"
+      ],
+      "Probox": [
+        "F",
+        "F Extra Package",
+        "F Extra Package Limited",
+        "F Manual Extra Package"
+      ],
+      "Raize": [
+        "X",
+        "Z"
+      ],
+      "Rav4": [
+        "G",
+        "Sport",
+        "Style",
+        "Style S Package",
+        "X"
+      ],
+      "Rush": [
+        "G A/T",
+        "G L Package",
+        "G Limited",
+        "G M/T",
+        "S",
+        "X",
+        "X Smart Edition"
+      ],
+      "Sienta": [
+        "G",
+        "X",
+        "X LIMITED"
+      ],
+      "Surf": [
+        "SSR-G 2.7",
+        "SSR-G 3.0D",
+        "SSR-G 3.4",
+        "SSR-G 4.0",
+        "SSR-X 2.7",
+        "SSR-X 3.0D",
+        "SSR-X 3.4",
+        "SSR-X 4.0"
+      ],
+      "Town": [
+        "Ace"
+      ],
+      "Tundra": [
+        "5.7i"
+      ],
+      "Vitz": [
+        "B 1.0",
+        "B Intelligent Package 1.0",
+        "B S Edition 1.0",
+        "F 1.0",
+        "F 1.3",
+        "F 1.5",
+        "F Chambre A Paris Collection 1.0",
+        "F Intelligent Package 1.0",
+        "F Limited 1.0",
+        "F Limited 1.3",
+        "F Limited II 1.0",
+        "F Limited II 1.3",
+        "F M Package 1.0",
+        "F Smart Stop Package 1.3",
+        "F Smile Edition 1.0",
+        "F Smile Edition 1.3",
+        "FL 1.0",
+        "Hybrid F 1.5",
+        "Hybrid U 1.5",
+        "Jewela 1.0",
+        "Jewela 1.3",
+        "Jewela Smart Stop Package 1.0",
+        "Jewela Smart Stop Package 1.3",
+        "RS 1.3",
+        "RS 1.5",
+        "RS GS 1.5",
+        "U 1.0",
+        "U 1.3",
+        "U 1.5",
+        "iLL 1.0",
+        "iLL 1.3",
+        "iLL 1.5"
+      ],
+      "Voxy": [
+        "TRANS-X",
+        "V",
+        "X",
+        "X L EDITION",
+        "Z",
+        "Z GS",
+        "ZS",
+        "ZS GS VERSION EDGE",
+        "ZS KIRAMEKI III"
+      ],
+      "Wish": [
+        "1.8 X Aero Sports Package Limited",
+        "1.8 X Limited",
+        "1.8S",
+        "1.8X"
+      ],
+      "Yaris": [
+        "ATIV CVT 1.3",
+        "ATIV MT 1.3",
+        "ATIV X CVT 1.5",
+        "ATIV X MT 1.5",
+        "Cross",
+        "GLI CVT 1.3",
+        "GLI MT 1.3"
+      ]
+    },
+    "United": {
+      "Bravo": [
+        "Base Grade"
+      ]
+    }
+  },
+  "cities": [
+    "Abdul Hakeem",
+    "Abottabad",
+    "Adda jahan khan",
+    "Adda shaiwala",
+    "Ahmed Pur East",
+    "Ahmedpur Lamma",
+    "Akhora khattak",
+    "Allahabad",
+    "Arifwala",
+    "Attock",
+    "Babarloi",
+    "Badin",
+    "Bahawal Nagar",
+    "Bahawalpur",
+    "Bannu",
+    "Bat khela",
+    "Bhakkar",
+    "Bhalwal",
+    "Bhera",
+    "Bhimber",
+    "Bhirya road",
+    "Burewala",
+    "Chakwal",
+    "Charsadda",
+    "Chichawatni",
+    "Chiniot",
+    "Chishtian",
+    "Chitral",
+    "Chowk azam",
+    "Chunian",
+    "D.G.Khan",
+    "Dadu",
+    "Dadyal Ak",
+    "Dargai",
+    "Daska",
+    "Daulatpur",
+    "Depal pur",
+    "Dera ismail khan",
+    "Dera murad jamali",
+    "Dina",
+    "Dinga",
+    "Dir",
+    "Dunia Pur",
+    "Faisalabad",
+    "Farooqabad",
+    "Fateh Jang",
+    "Fort Abbass",
+    "Gambat",
+    "Ghotki",
+    "Gilgit",
+    "Gojar khan",
+    "Gojra",
+    "Gujar Khan",
+    "Gujranwala",
+    "Gujrat",
+    "Hafizabad",
+    "Hala",
+    "Hari pur",
+    "Haroonabad",
+    "Hasilpur",
+    "Hassan abdal",
+    "Hayatabad",
+    "Hujra Shah Mukeem",
+    "Hyderabad",
+    "Iskandarabad",
+    "Islamabad",
+    "Jacobabad",
+    "Jahaniya",
+    "Jampur",
+    "Jamshoro",
+    "Jaranwala",
+    "Jauharabad",
+    "Jehangira",
+    "Jehlum",
+    "Jhang",
+    "Kacha khooh",
+    "Kallar Saddiyian",
+    "Kamalia",
+    "Kamoke",
+    "Karachi",
+    "Karak",
+    "Karore lalisan",
+    "Kashmir",
+    "Kashmore",
+    "Kasur",
+    "Khair Pur Mirs",
+    "Khairpur",
+    "Khanewal",
+    "Kharian",
+    "Khewra",
+    "Khurrianwala",
+    "Khushab",
+    "Kohat",
+    "Kot addu",
+    "Kot radha kishan",
+    "Kotly Ak",
+    "Lahore",
+    "Laki marwat",
+    "Laliah",
+    "Larkana",
+    "Lasbella",
+    "Layyah",
+    "Liaqat Pur",
+    "Lodhran",
+    "Lower Dir",
+    "Madina",
+    "Mandi bahauddin",
+    "Mansahra",
+    "Mardan",
+    "Mehar",
+    "Melsi",
+    "Mian Channu",
+    "Mian Wali",
+    "Mirpur A.K.",
+    "Mirpur khas",
+    "Mirpur mathelo",
+    "Moro",
+    "Multan",
+    "Muridkay",
+    "Murree",
+    "Muzaffar Gargh",
+    "Muzaffarabad",
+    "Nankana sahib",
+    "Narowal",
+    "Nawabshah",
+    "Nowshera",
+    "Nowshera cantt",
+    "Okara",
+    "Other",
+    "Pak pattan sharif",
+    "Pattoki",
+    "Peshawar",
+    "Phalia",
+    "Phool nagar",
+    "Pir mahal",
+    "Quetta",
+    "Rahim Yar Khan",
+    "Raiwind",
+    "Rajanpur",
+    "Ranipur",
+    "Rawala kot",
+    "Rawalpindi",
+    "Rawat",
+    "Renala khurd",
+    "Sadiqabad",
+    "Sahiwal",
+    "Sambrial",
+    "Sanghar",
+    "Sanghi",
+    "Sara e naurang",
+    "Sara-E-Alamgir",
+    "Sargodha",
+    "Sawabi",
+    "Shadiwal",
+    "Shahpur chakar",
+    "Shaikhupura",
+    "Shakargarh",
+    "Shehdadpur",
+    "Shiekhopura",
+    "Shikar pur",
+    "Shuja Abad",
+    "Sialkot",
+    "Sibi",
+    "Sohawa",
+    "Sukkur",
+    "Swat",
+    "Swatmingora",
+    "Talagang",
+    "Tandiliyawala",
+    "Tando Allah Yar",
+    "Tando Muhammad Khan",
+    "Taxila",
+    "Thatta",
+    "Toba Tek Singh",
+    "Umer Kot",
+    "Un-Registered",
+    "Vehari",
+    "Wah cantt",
+    "Warburton",
+    "Wazirabad",
+    "Yazman mandi",
+    "Zafarwal"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual"
+  ],
+  "assemblies": [
+    "Imported",
+    "Local"
+  ],
+  "year_range": [
+    1990,
+    2021
+  ]
+}
